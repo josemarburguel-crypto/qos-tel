@@ -29,7 +29,7 @@ p {
 /* Hero */
 #background {
     min-height: 90vh;
-    background: black url(../img/familia-enjoin.jpg) no-repeat center top;
+    background: black url(../img/familia-usuando-internet.jpg) no-repeat center top;
     margin-bottom: 100px;
 }
 
@@ -457,5 +457,6 @@ footer p:last-child > a:hover {
     #localizacao > iframe {
         width: 90%;
     }
+
 
 }
